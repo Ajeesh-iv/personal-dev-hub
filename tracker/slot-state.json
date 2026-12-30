@@ -5,7 +5,8 @@
         "01_morning_journal",
         "02_portfolio_snapshot",
         "03_hn_ai_pulse",
-        "04_devto_pulse"
+        "04_devto_pulse",
+        "05_prompt_vault"
       ],
       "runs": [
         {
@@ -31,6 +32,12 @@
           "summary": "Synced 8 Dev.to articles",
           "utc": "2026-12-30 11:13:52 UTC",
           "ist": "2026-12-30 16:43:52 IST"
+        },
+        {
+          "slot": "05_prompt_vault",
+          "summary": "Updated prompt vault spotlight: Python Asyncio Concurrency & Timeout Guard",
+          "utc": "2026-12-30 11:13:54 UTC",
+          "ist": "2026-12-30 16:43:54 IST"
         }
       ]
     }
