@@ -1,0 +1,52 @@
+name: Daily Personal Hub Sync
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Sync mode: scheduled, catchup, or slot"
+        required: false
+        default: "scheduled"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: personal-dev-hub-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-hub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run daily hub orchestrator
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'scheduled' }}"
+          python -m scripts.daily_orchestrator --mode "$MODE" --commit
+
+      - name: Push synced updates
+        run: |
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin main; then
+              exit 0
+            fi
+            sleep 3
+          done
+          exit 1

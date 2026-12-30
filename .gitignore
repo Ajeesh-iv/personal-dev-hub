@@ -1,0 +1,29 @@
+# Local workspace & assistant files
+.jarvisignore
+.jarvis/
+jarvis-*.json
+
+# Environment & secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary files
+logs/
+*.log
+*.tmp
+.cache/
