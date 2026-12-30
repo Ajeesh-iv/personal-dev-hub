@@ -49,13 +49,26 @@ SLOT_MAP = {name: (msg, fn) for name, msg, fn in SLOTS}
 
 
 def _run_git(*args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(
-        ["git", *args],
-        cwd=str(ROOT_DIR),
-        text=True,
-        capture_output=True,
-        check=check,
-    )
+    import time
+
+    last_err: subprocess.CalledProcessError | None = None
+    for attempt in range(3):
+        try:
+            return subprocess.run(
+                ["git", *args],
+                cwd=str(ROOT_DIR),
+                text=True,
+                capture_output=True,
+                check=check,
+            )
+        except subprocess.CalledProcessError as exc:
+            last_err = exc
+            if exc.returncode == 128 and attempt < 2:
+                time.sleep(0.5)
+                continue
+            detail = (exc.stderr or exc.stdout or "").strip()
+            raise RuntimeError(f"git {' '.join(args)} failed ({exc.returncode}): {detail}") from exc
+    raise RuntimeError(f"git {' '.join(args)} failed: {last_err}")
 
 
 def _today_git_commit_count(today_utc: str) -> int:
