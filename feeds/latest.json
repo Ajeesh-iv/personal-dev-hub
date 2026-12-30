@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-30",
+  "hacker_news": [
+    {
+      "id": 51105149,
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "score": 293,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 51102137,
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "score": 131,
+      "by": "champike"
+    },
+    {
+      "id": 51099219,
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "score": 127,
+      "by": "imshuhao"
+    },
+    {
+      "id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "score": 302,
+      "by": "amarlearning"
+    },
+    {
+      "id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "score": 18,
+      "by": "hubraumhugo"
+    },
+    {
+      "id": 51109070,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 1159,
+      "by": "MrFinch"
+    },
+    {
+      "id": 51115843,
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "score": 71,
+      "by": "matt_d"
+    },
+    {
+      "id": 51115249,
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "score": 131,
+      "by": "piyh"
+    }
+  ],
+  "devto": [],
+  "releases": [],
+  "updated_utc": "2026-12-30 11:13 UTC",
+  "updated_ist": "2026-12-30 16:43 IST"
+}
