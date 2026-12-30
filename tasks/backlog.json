@@ -1,5 +1,5 @@
 {
-  "next_id": 4,
+  "next_id": 5,
   "tasks": [
     {
       "id": 1,
@@ -19,6 +19,13 @@
       "id": 3,
       "title": "Document reusable AI prompt & TypeScript patterns in Personal Dev Hub",
       "priority": "medium",
+      "status": "open",
+      "created": "2026-12-30"
+    },
+    {
+      "id": 4,
+      "title": "Update repo descriptions",
+      "priority": "high",
       "status": "open",
       "created": "2026-12-30"
     }
