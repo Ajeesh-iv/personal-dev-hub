@@ -1,0 +1,241 @@
+{
+  "username": "Ajeesh-iv",
+  "updated_utc": "2026-12-30 11:12 UTC",
+  "updated_ist": "2026-12-30 16:42 IST",
+  "public_repos": 25,
+  "followers": 3,
+  "total_stars": 25,
+  "contributions": {
+    "total_year": 103,
+    "today_count": 3,
+    "active_days": 25,
+    "current_streak": 1
+  },
+  "repos": [
+    {
+      "name": "personal-dev-hub",
+      "url": "https://github.com/Ajeesh-iv/personal-dev-hub",
+      "language": "Markdown",
+      "stars": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-30",
+      "description": "Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker"
+    },
+    {
+      "name": "Ajeesh-iv",
+      "url": "https://github.com/Ajeesh-iv/Ajeesh-iv",
+      "language": "PowerShell",
+      "stars": 2,
+      "open_issues": 0,
+      "pushed_at": "2026-12-30",
+      "description": ""
+    },
+    {
+      "name": "can-ai-cook",
+      "url": "https://github.com/Ajeesh-iv/can-ai-cook",
+      "language": "TypeScript",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-28",
+      "description": ""
+    },
+    {
+      "name": "couple-verse",
+      "url": "https://github.com/Ajeesh-iv/couple-verse",
+      "language": "TypeScript",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-25",
+      "description": "game"
+    },
+    {
+      "name": "typing-game-",
+      "url": "https://github.com/Ajeesh-iv/typing-game-",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-15",
+      "description": "used to improve typing speed..."
+    },
+    {
+      "name": "amal-reminder-agent",
+      "url": "https://github.com/Ajeesh-iv/amal-reminder-agent",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-11",
+      "description": "it reminds us our tasks and manages the ERP"
+    },
+    {
+      "name": "t3code",
+      "url": "https://github.com/Ajeesh-iv/t3code",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-11",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "name": "alarm-amal",
+      "url": "https://github.com/Ajeesh-iv/alarm-amal",
+      "language": "TypeScript",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-09",
+      "description": ""
+    },
+    {
+      "name": "amal-agent",
+      "url": "https://github.com/Ajeesh-iv/amal-agent",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-09",
+      "description": ""
+    },
+    {
+      "name": "BOQ-from-cad",
+      "url": "https://github.com/Ajeesh-iv/BOQ-from-cad",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-12-04",
+      "description": "this application is used to get direct boq from the cad model"
+    },
+    {
+      "name": "A2A-Computers",
+      "url": "https://github.com/Ajeesh-iv/A2A-Computers",
+      "language": "JavaScript",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-10-04",
+      "description": "A complete dashboard of a computer sales and service company"
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/Ajeesh-iv/portfolio",
+      "language": "HTML",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-10-03",
+      "description": "its my own portfolio"
+    },
+    {
+      "name": "TN-skills",
+      "url": "https://github.com/Ajeesh-iv/TN-skills",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-10-01",
+      "description": ""
+    },
+    {
+      "name": "typing-game",
+      "url": "https://github.com/Ajeesh-iv/typing-game",
+      "language": "HTML",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-27",
+      "description": "used to improve typing speed..."
+    },
+    {
+      "name": "chat-app",
+      "url": "https://github.com/Ajeesh-iv/chat-app",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-24",
+      "description": "Responsive Next.js + TypeScript + Tailwind chat-app scaffold, Vercel-ready"
+    },
+    {
+      "name": "aether-application",
+      "url": "https://github.com/Ajeesh-iv/aether-application",
+      "language": "Kotlin",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-24",
+      "description": "messages"
+    },
+    {
+      "name": "Wp",
+      "url": "https://github.com/Ajeesh-iv/Wp",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-24",
+      "description": "encryption"
+    },
+    {
+      "name": "One-to-one-chat",
+      "url": "https://github.com/Ajeesh-iv/One-to-one-chat",
+      "language": "Kotlin",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-24",
+      "description": "Chatting application"
+    },
+    {
+      "name": "Smart-app",
+      "url": "https://github.com/Ajeesh-iv/Smart-app",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-23",
+      "description": "android automation tool"
+    },
+    {
+      "name": "Private-chatting-application-",
+      "url": "https://github.com/Ajeesh-iv/Private-chatting-application-",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-22",
+      "description": "Privacy 🔏 end-to-end encryption"
+    },
+    {
+      "name": "Workflow-",
+      "url": "https://github.com/Ajeesh-iv/Workflow-",
+      "language": "Kotlin",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-22",
+      "description": "Useful for android automation"
+    },
+    {
+      "name": "privacy-first-ai-assistant",
+      "url": "https://github.com/Ajeesh-iv/privacy-first-ai-assistant",
+      "language": "Python",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-18",
+      "description": "nothing"
+    },
+    {
+      "name": "realtime-collaboration-engine",
+      "url": "https://github.com/Ajeesh-iv/realtime-collaboration-engine",
+      "language": "Markdown",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-18",
+      "description": "nothing"
+    },
+    {
+      "name": "rag-platform",
+      "url": "https://github.com/Ajeesh-iv/rag-platform",
+      "language": "Python",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-18",
+      "description": "nothing"
+    },
+    {
+      "name": "mellifluous-duckanoo-84296b",
+      "url": "https://github.com/Ajeesh-iv/mellifluous-duckanoo-84296b",
+      "language": "TypeScript",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-08-08",
+      "description": ""
+    }
+  ]
+}
