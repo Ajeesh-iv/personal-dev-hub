@@ -58,7 +58,96 @@
       "by": "piyh"
     }
   ],
-  "devto": [],
+  "devto": [
+    {
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "reactions": 29,
+      "tags": [
+        "ai",
+        "aws",
+        "devops",
+        "discuss"
+      ]
+    },
+    {
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "reactions": 49,
+      "tags": [
+        "discuss",
+        "ai",
+        "devops",
+        "productivity"
+      ]
+    },
+    {
+      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+      "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+      "reactions": 14,
+      "tags": [
+        "ai",
+        "agents",
+        "mcp",
+        "beginners"
+      ]
+    },
+    {
+      "title": "When Content Becomes Abundant, What Happens to Its Value?",
+      "url": "https://dev.to/yonka/when-content-becomes-abundant-what-happens-to-its-value-4b45",
+      "reactions": 9,
+      "tags": [
+        "ai",
+        "discuss",
+        "watercooler",
+        "writing"
+      ]
+    },
+    {
+      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+      "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+      "reactions": 10,
+      "tags": [
+        "ai",
+        "agents",
+        "claudecode",
+        "productivity"
+      ]
+    },
+    {
+      "title": "I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too",
+      "url": "https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl",
+      "reactions": 11,
+      "tags": [
+        "ai",
+        "llm",
+        "testing",
+        "discuss"
+      ]
+    },
+    {
+      "title": "Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?",
+      "url": "https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp",
+      "reactions": 9,
+      "tags": [
+        "ai",
+        "programming",
+        "agents",
+        "softwareengineering"
+      ]
+    },
+    {
+      "title": "Your agent's retry loop is a billing multiplier — not a safety net",
+      "url": "https://dev.to/tokenlat/your-agents-retry-loop-is-a-billing-multiplier-not-a-safety-net-423f",
+      "reactions": 7,
+      "tags": [
+        "ai",
+        "agents",
+        "devops",
+        "architecture"
+      ]
+    }
+  ],
   "releases": [],
   "updated_utc": "2026-12-30 11:13 UTC",
   "updated_ist": "2026-12-30 16:43 IST"
