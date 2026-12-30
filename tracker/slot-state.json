@@ -10,7 +10,8 @@
         "06_midday_journal",
         "07_daily_kata",
         "08_snippet_spotlight",
-        "12_dashboard_render"
+        "12_dashboard_render",
+        "09_tech_radar"
       ],
       "runs": [
         {
@@ -66,6 +67,12 @@
           "summary": "Rebuilt README.md and status-badge.svg (8 slots today)",
           "utc": "2026-12-30 11:14:06 UTC",
           "ist": "2026-12-30 16:44:06 IST"
+        },
+        {
+          "slot": "09_tech_radar",
+          "summary": "Tracked 5 stack releases",
+          "utc": "2026-12-30 11:15:44 UTC",
+          "ist": "2026-12-30 16:45:44 IST"
         }
       ]
     }
