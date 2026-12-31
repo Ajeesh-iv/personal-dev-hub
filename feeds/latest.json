@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "hacker_news": [
     {
-      "id": 51105149,
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 293,
-      "by": "theanonymousone"
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 1009,
+      "by": "frabjoused"
     },
     {
-      "id": 51102137,
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "score": 131,
-      "by": "champike"
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 858,
+      "by": "jonathanhuang"
     },
     {
-      "id": 51099219,
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
-      "score": 127,
-      "by": "imshuhao"
+      "id": 51120843,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 457,
+      "by": "idempotent_"
     },
     {
-      "id": 51090202,
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 302,
-      "by": "amarlearning"
-    },
-    {
-      "id": 51117176,
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 18,
-      "by": "hubraumhugo"
-    },
-    {
-      "id": 51109070,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1159,
-      "by": "MrFinch"
-    },
-    {
-      "id": 51115843,
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "id": 51112272,
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
       "score": 71,
-      "by": "matt_d"
+      "by": "ndmrs"
     },
     {
-      "id": 51115249,
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "score": 131,
-      "by": "piyh"
+      "id": 51077779,
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "score": 172,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 51121955,
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 482,
+      "by": "mraniki"
+    },
+    {
+      "id": 51125566,
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "score": 115,
+      "by": "stinger"
+    },
+    {
+      "id": 51125003,
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "score": 157,
+      "by": "upofadown"
     }
   ],
   "devto": [
@@ -185,6 +185,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2026-12-30 11:15 UTC",
-  "updated_ist": "2026-12-30 16:45 IST"
+  "updated_utc": "2026-12-31 04:38 UTC",
+  "updated_ist": "2026-12-31 10:08 IST"
 }

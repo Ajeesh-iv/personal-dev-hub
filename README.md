@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2026-12-31 06:47 IST` (`2026-12-31 01:17 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `2 / 12`
+> **Last Synced:** `2026-12-31 10:09 IST` (`2026-12-31 04:39 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `3 / 12`
 
 ## Quick Personal Commands
 
@@ -49,11 +49,11 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 
 ## Today's AI & Engineering Pulse
 
-- **HN (293▲):** [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
-- **HN (131▲):** [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
-- **HN (127▲):** [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
-- **HN (302▲):** [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-- **HN (18▲):** [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+- **HN (1009▲):** [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- **HN (858▲):** [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- **HN (457▲):** [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
+- **HN (71▲):** [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+- **HN (172▲):** [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
 - **Dev.to (❤️ 29):** [My AI agent said it cleared two queues. It never made the call.](https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg)
 - **Dev.to (❤️ 49):** [OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g)
 - **Dev.to (❤️ 14):** [Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions](https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl)
