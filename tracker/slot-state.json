@@ -88,7 +88,8 @@
         "01_morning_journal",
         "02_portfolio_snapshot",
         "03_hn_ai_pulse",
-        "04_devto_pulse"
+        "04_devto_pulse",
+        "05_prompt_vault"
       ],
       "runs": [
         {
@@ -114,6 +115,12 @@
           "summary": "Synced 8 Dev.to articles",
           "utc": "2026-12-31 04:42:08 UTC",
           "ist": "2026-12-31 10:12:08 IST"
+        },
+        {
+          "slot": "05_prompt_vault",
+          "summary": "Updated prompt vault spotlight: Postgres Query Plan & Index Tuner",
+          "utc": "2026-12-31 05:17:37 UTC",
+          "ist": "2026-12-31 10:47:37 IST"
         }
       ]
     }

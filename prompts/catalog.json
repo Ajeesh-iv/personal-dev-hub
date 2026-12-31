@@ -49,6 +49,6 @@
       "prompt": "Trace untrusted inputs through auth checks, SQL/command calls, SSRF surfaces, and secret handling. Flag concrete exploit paths and minimal remediations."
     }
   ],
-  "spotlight_id": "py-async-debug",
-  "updated_utc": "2026-12-30 11:13 UTC"
+  "spotlight_id": "sql-index-plan",
+  "updated_utc": "2026-12-31 05:17 UTC"
 }

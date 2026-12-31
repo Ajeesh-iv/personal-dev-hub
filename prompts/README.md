@@ -1,11 +1,11 @@
 # Personal AI Prompt Engineering Vault
 
-> Updated: `2026-12-30 16:43 IST` (`2026-12-30 11:13 UTC`)
+> Updated: `2026-12-31 10:47 IST` (`2026-12-31 05:17 UTC`)
 
-## Today's Spotlight Prompt — Python Asyncio Concurrency & Timeout Guard (`Python`)
+## Today's Spotlight Prompt — Postgres Query Plan & Index Tuner (`Databases`)
 
 ```text
-Audit async tasks for unbounded concurrency, missing timeouts, swallowed cancellations, and blocking I/O on the event loop. Refactor using asyncio.TaskGroup and explicit Semaphores.
+Given this SQL query and EXPLAIN ANALYZE output, identify sequential scans, bad row estimates, or N+1 loops. Recommend a minimal composite/partial index and verify write overhead.
 ```
 
 ## Full Prompt Library (8)
