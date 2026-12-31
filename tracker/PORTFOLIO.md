@@ -1,18 +1,18 @@
 # GitHub Portfolio Snapshot — @Ajeesh-iv
 
-> Updated: `2026-12-30 16:42 IST` (`2026-12-30 11:12 UTC`)
+> Updated: `2026-12-31 06:47 IST` (`2026-12-31 01:17 UTC`)
 
 - **Public Repos:** `25`
-- **Total Stars:** `25`
+- **Total Stars:** `26`
 - **Followers:** `3`
-- **Yearly Contributions:** `103`
-- **Today's Public Contributions:** `3` / `10+ target`
-- **Current Streak:** `1 days`
+- **Yearly Contributions:** `120`
+- **Today's Public Contributions:** `1` / `10+ target`
+- **Current Streak:** `2 days`
 
 | Repository | Stack | Stars | Last Pushed | Description |
 | --- | --- | ---: | --- | --- |
-| [personal-dev-hub](https://github.com/Ajeesh-iv/personal-dev-hub) | `Markdown` | 0 | `2026-12-30` | Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker |
-| [Ajeesh-iv](https://github.com/Ajeesh-iv/Ajeesh-iv) | `PowerShell` | 2 | `2026-12-30` | — |
+| [personal-dev-hub](https://github.com/Ajeesh-iv/personal-dev-hub) | `Python` | 1 | `2026-12-31` | Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker |
+| [Ajeesh-iv](https://github.com/Ajeesh-iv/Ajeesh-iv) | `PowerShell` | 2 | `2026-12-31` | — |
 | [can-ai-cook](https://github.com/Ajeesh-iv/can-ai-cook) | `TypeScript` | 1 | `2026-12-28` | — |
 | [couple-verse](https://github.com/Ajeesh-iv/couple-verse) | `TypeScript` | 1 | `2026-12-25` | game |
 | [typing-game-](https://github.com/Ajeesh-iv/typing-game-) | `Markdown` | 1 | `2026-12-15` | used to improve typing speed... |
