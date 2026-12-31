@@ -1,7 +1,7 @@
 # Daily Engineering Katas & Micro-Patterns
 
-- **Current Focus (2026-12-30):** [AI Agents — Schema-Validated Tool Outputs](./daily-kata.md)
-- **Takeaway:** Constrained JSON schemas + deterministic validation retries cut downstream agent parsing failures dramatically.
+- **Current Focus (2026-12-31):** [Web Performance — Exponential Backoff with Full Jitter](./daily-kata.md)
+- **Takeaway:** Always combine retry backoff with random jitter to prevent synchronized thundering-herd retries against APIs.
 
 ## Rotation Index
 

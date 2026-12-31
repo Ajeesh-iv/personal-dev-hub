@@ -1,11 +1,11 @@
-# Daily Engineering Kata — 2026-12-30
+# Daily Engineering Kata — 2026-12-31
 
-> Refreshed: `2026-12-30 16:43 IST` (`2026-12-30 11:13 UTC`)
+> Refreshed: `2026-12-31 11:00 IST` (`2026-12-31 05:30 UTC`)
 
-## AI Agents — Schema-Validated Tool Outputs
+## Web Performance — Exponential Backoff with Full Jitter
 
-**Key Principle:** Constrained JSON schemas + deterministic validation retries cut downstream agent parsing failures dramatically.
+**Key Principle:** Always combine retry backoff with random jitter to prevent synchronized thundering-herd retries against APIs.
 
 ```
-Validate model JSON with strict schema checks before mutating external state.
+delay = random.uniform(0, min(cap_s, base_s * (2 ** attempt)))
 ```
