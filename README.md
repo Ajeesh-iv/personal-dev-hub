@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2026-12-31 12:47 IST` (`2026-12-31 07:17 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `12 / 12`
+> **Last Synced:** `2026-12-31 14:54 IST` (`2026-12-31 09:24 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `12 / 12`
 
 ## Quick Personal Commands
 
@@ -49,11 +49,11 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 
 ## Today's AI & Engineering Pulse
 
-- **HN (1009▲):** [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-- **HN (858▲):** [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
-- **HN (457▲):** [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
-- **HN (71▲):** [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
-- **HN (172▲):** [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
+- **HN (1136▲):** [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- **HN (51▲):** [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
+- **HN (557▲):** [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
+- **HN (1015▲):** [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- **HN (103▲):** [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
 - **Dev.to (❤️ 80):** [changelog-bot v1.0.0 Is Here!! 🎉🤖](https://dev.to/necoz/changelog-bot-v100-is-here-1gcl)
 - **Dev.to (❤️ 7):** [On the joy of programming and the weightlessness of achievement](https://dev.to/pvsdev/on-the-joy-of-programming-and-the-weightlessness-of-achievement-231i)
 - **Dev.to (❤️ 3):** [An Agent Can Propose the Work. What Gets to Change the Repo?](https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7)
