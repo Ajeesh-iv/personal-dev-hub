@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2026-12-31 10:09 IST` (`2026-12-31 04:39 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `3 / 12`
+> **Last Synced:** `2026-12-31 10:12 IST` (`2026-12-31 04:42 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `4 / 12`
 
 ## Quick Personal Commands
 
@@ -54,9 +54,9 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 - **HN (457▲):** [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 - **HN (71▲):** [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
 - **HN (172▲):** [A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)
-- **Dev.to (❤️ 29):** [My AI agent said it cleared two queues. It never made the call.](https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg)
-- **Dev.to (❤️ 49):** [OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g)
-- **Dev.to (❤️ 14):** [Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions](https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl)
+- **Dev.to (❤️ 80):** [changelog-bot v1.0.0 Is Here!! 🎉🤖](https://dev.to/necoz/changelog-bot-v100-is-here-1gcl)
+- **Dev.to (❤️ 7):** [On the joy of programming and the weightlessness of achievement](https://dev.to/pvsdev/on-the-joy-of-programming-and-the-weightlessness-of-achievement-231i)
+- **Dev.to (❤️ 3):** [An Agent Can Propose the Work. What Gets to Change the Repo?](https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7)
 
 ## Automated Daily Cadence (10+ Contributions/Day)
 

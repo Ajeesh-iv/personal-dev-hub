@@ -60,91 +60,90 @@
   ],
   "devto": [
     {
-      "title": "My AI agent said it cleared two queues. It never made the call.",
-      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
-      "reactions": 29,
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "reactions": 80,
       "tags": [
-        "ai",
-        "aws",
-        "devops",
-        "discuss"
+        "opensource",
+        "githubactions",
+        "cli",
+        "ai"
       ]
     },
     {
-      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
-      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
-      "reactions": 49,
-      "tags": [
-        "discuss",
-        "ai",
-        "devops",
-        "productivity"
-      ]
-    },
-    {
-      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
-      "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
-      "reactions": 14,
-      "tags": [
-        "ai",
-        "agents",
-        "mcp",
-        "beginners"
-      ]
-    },
-    {
-      "title": "When Content Becomes Abundant, What Happens to Its Value?",
-      "url": "https://dev.to/yonka/when-content-becomes-abundant-what-happens-to-its-value-4b45",
-      "reactions": 9,
-      "tags": [
-        "ai",
-        "discuss",
-        "watercooler",
-        "writing"
-      ]
-    },
-    {
-      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
-      "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
-      "reactions": 10,
-      "tags": [
-        "ai",
-        "agents",
-        "claudecode",
-        "productivity"
-      ]
-    },
-    {
-      "title": "I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too",
-      "url": "https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl",
-      "reactions": 11,
-      "tags": [
-        "ai",
-        "llm",
-        "testing",
-        "discuss"
-      ]
-    },
-    {
-      "title": "Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?",
-      "url": "https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp",
-      "reactions": 9,
-      "tags": [
-        "ai",
-        "programming",
-        "agents",
-        "softwareengineering"
-      ]
-    },
-    {
-      "title": "Your agent's retry loop is a billing multiplier — not a safety net",
-      "url": "https://dev.to/tokenlat/your-agents-retry-loop-is-a-billing-multiplier-not-a-safety-net-423f",
+      "title": "On the joy of programming and the weightlessness of achievement",
+      "url": "https://dev.to/pvsdev/on-the-joy-of-programming-and-the-weightlessness-of-achievement-231i",
       "reactions": 7,
       "tags": [
         "ai",
+        "programming",
+        "agents"
+      ]
+    },
+    {
+      "title": "An Agent Can Propose the Work. What Gets to Change the Repo?",
+      "url": "https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7",
+      "reactions": 3,
+      "tags": [
+        "ai",
         "agents",
-        "devops",
+        "githubactions",
+        "devops"
+      ]
+    },
+    {
+      "title": "Coding Agents Broke the Test Pyramid",
+      "url": "https://dev.to/tomerbendavid/the-testing-diamond-when-coding-agents-write-your-tests-1p3a",
+      "reactions": 2,
+      "tags": [
+        "testing",
+        "ai",
+        "coding",
         "architecture"
+      ]
+    },
+    {
+      "title": "IntelliJ found 0 problems in my AI agent's code. Three minutes later it found 93.",
+      "url": "https://dev.to/codeswithroh/intellij-found-0-problems-in-my-ai-agents-code-three-minutes-later-it-found-93-19g8",
+      "reactions": 6,
+      "tags": [
+        "ai",
+        "kotlin",
+        "jetbrains",
+        "showdev"
+      ]
+    },
+    {
+      "title": "Vibe Coding, Where Are You? In My Personal Toolbox.",
+      "url": "https://dev.to/startupcafe/vibe-coding-where-are-you-in-my-personal-toolbox-1eeb",
+      "reactions": 17,
+      "tags": [
+        "showdev",
+        "vibecoding",
+        "ai",
+        "productivity"
+      ]
+    },
+    {
+      "title": "OpenAI Codex: Stop Repeating Yourself and Make Your Knowledge Reusable",
+      "url": "https://dev.to/robertobutti/openai-codex-stop-repeating-yourself-and-make-your-knowledge-reusable-1j14",
+      "reactions": 0,
+      "tags": [
+        "openai",
+        "codex",
+        "ai",
+        "productivity"
+      ]
+    },
+    {
+      "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
+      "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
+      "reactions": 22,
+      "tags": [
+        "discuss",
+        "ai",
+        "security",
+        "mcp"
       ]
     }
   ],
@@ -185,6 +184,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2026-12-31 04:38 UTC",
-  "updated_ist": "2026-12-31 10:08 IST"
+  "updated_utc": "2026-12-31 04:42 UTC",
+  "updated_ist": "2026-12-31 10:12 IST"
 }
