@@ -164,10 +164,10 @@
     },
     {
       "repo": "openai/openai-python",
-      "tag": "v3.76.1",
-      "name": "v3.76.1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
-      "published": "2026-12-23"
+      "tag": "v3.77.0",
+      "name": "v3.77.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "published": "2026-12-30"
     },
     {
       "repo": "astral-sh/uv",
@@ -184,6 +184,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2026-12-31 04:42 UTC",
-  "updated_ist": "2026-12-31 10:12 IST"
+  "updated_utc": "2026-12-31 05:30 UTC",
+  "updated_ist": "2026-12-31 11:00 IST"
 }

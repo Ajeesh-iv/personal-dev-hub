@@ -92,7 +92,8 @@
         "05_prompt_vault",
         "06_midday_journal",
         "07_daily_kata",
-        "08_snippet_spotlight"
+        "08_snippet_spotlight",
+        "09_tech_radar"
       ],
       "runs": [
         {
@@ -142,6 +143,12 @@
           "summary": "Spotlighted snippet python/http_retry.py (3 indexed)",
           "utc": "2026-12-31 05:30:05 UTC",
           "ist": "2026-12-31 11:00:05 IST"
+        },
+        {
+          "slot": "09_tech_radar",
+          "summary": "Tracked 5 stack releases",
+          "utc": "2026-12-31 05:30:12 UTC",
+          "ist": "2026-12-31 11:00:12 IST"
         }
       ]
     }
