@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2026-12-31 23:24 IST` (`2026-12-31 17:54 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `12 / 12`
+> **Last Synced:** `2027-01-01 05:06 IST` (`2026-12-31 23:36 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `12 / 12`
 
 ## Quick Personal Commands
 
@@ -49,11 +49,11 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 
 ## Today's AI & Engineering Pulse
 
-- **HN (715▲):** [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
-- **HN (63▲):** [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
-- **HN (182▲):** [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
-- **HN (59▲):** [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
-- **HN (36▲):** [Microsoft's AI Chief: 15 predictions for 2027](https://x.com/mustafasuleyman/status/2137942334503370810)
+- **HN (62▲):** [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+- **HN (1246▲):** [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- **HN (291▲):** [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+- **HN (126▲):** [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
+- **HN (98▲):** [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 - **Dev.to (❤️ 80):** [changelog-bot v1.0.0 Is Here!! 🎉🤖](https://dev.to/necoz/changelog-bot-v100-is-here-1gcl)
 - **Dev.to (❤️ 7):** [On the joy of programming and the weightlessness of achievement](https://dev.to/pvsdev/on-the-joy-of-programming-and-the-weightlessness-of-achievement-231i)
 - **Dev.to (❤️ 3):** [An Agent Can Propose the Work. What Gets to Change the Repo?](https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7)

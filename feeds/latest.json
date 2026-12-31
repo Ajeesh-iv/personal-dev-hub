@@ -2,60 +2,60 @@
   "date": "2026-12-31",
   "hacker_news": [
     {
+      "id": 51139415,
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 62,
+      "by": "EA-3167"
+    },
+    {
       "id": 51133672,
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 715,
+      "score": 1246,
       "by": "ff00rr"
-    },
-    {
-      "id": 51103500,
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 63,
-      "by": "bookofjoe"
     },
     {
       "id": 51131787,
       "title": "Performance Prompts",
       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 182,
+      "score": 291,
       "by": "mfrw"
+    },
+    {
+      "id": 51103500,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 126,
+      "by": "bookofjoe"
     },
     {
       "id": 51104900,
       "title": "Nice Plaintext Formats",
       "url": "https://aartaka.me/plaintext-formats.html",
-      "score": 59,
+      "score": 98,
       "by": "zdw"
-    },
-    {
-      "id": 51135083,
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
-      "score": 36,
-      "by": "uxcolumbo"
     },
     {
       "id": 51103957,
       "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
       "url": "https://foxmot.com/",
-      "score": 28,
+      "score": 41,
       "by": "pell"
     },
     {
-      "id": 51133791,
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "score": 131,
-      "by": "saltysalt"
+      "id": 51137603,
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 63,
+      "by": "speckx"
     },
     {
-      "id": 51119503,
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "score": 72,
-      "by": "ilamont"
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 1264,
+      "by": "frabjoused"
     }
   ],
   "devto": [
@@ -184,6 +184,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2026-12-31 17:54 UTC",
-  "updated_ist": "2026-12-31 23:24 IST"
+  "updated_utc": "2026-12-31 23:35 UTC",
+  "updated_ist": "2027-01-01 05:05 IST"
 }
