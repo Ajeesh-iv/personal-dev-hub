@@ -217,7 +217,8 @@
         "04_devto_pulse",
         "05_prompt_vault",
         "06_midday_journal",
-        "07_daily_kata"
+        "07_daily_kata",
+        "08_snippet_spotlight"
       ],
       "runs": [
         {
@@ -261,6 +262,12 @@
           "summary": "Published daily kata: SQL — Window Functions Over Self-Joins",
           "utc": "2027-01-01 11:17:36 UTC",
           "ist": "2027-01-01 16:47:36 IST"
+        },
+        {
+          "slot": "08_snippet_spotlight",
+          "summary": "Spotlighted snippet typescript/typed_result.ts (3 indexed)",
+          "utc": "2027-01-01 13:17:35 UTC",
+          "ist": "2027-01-01 18:47:35 IST"
         }
       ]
     }
