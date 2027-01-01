@@ -218,7 +218,8 @@
         "05_prompt_vault",
         "06_midday_journal",
         "07_daily_kata",
-        "08_snippet_spotlight"
+        "08_snippet_spotlight",
+        "09_tech_radar"
       ],
       "runs": [
         {
@@ -268,6 +269,12 @@
           "summary": "Spotlighted snippet typescript/typed_result.ts (3 indexed)",
           "utc": "2027-01-01 13:17:35 UTC",
           "ist": "2027-01-01 18:47:35 IST"
+        },
+        {
+          "slot": "09_tech_radar",
+          "summary": "Tracked 5 stack releases",
+          "utc": "2027-01-01 15:17:38 UTC",
+          "ist": "2027-01-01 20:47:38 IST"
         }
       ]
     }
