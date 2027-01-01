@@ -1,18 +1,19 @@
 # GitHub Portfolio Snapshot — @Ajeesh-iv
 
-> Updated: `2026-12-31 06:47 IST` (`2026-12-31 01:17 UTC`)
+> Updated: `2027-01-01 08:47 IST` (`2027-01-01 03:17 UTC`)
 
-- **Public Repos:** `25`
-- **Total Stars:** `26`
+- **Public Repos:** `26`
+- **Total Stars:** `27`
 - **Followers:** `3`
-- **Yearly Contributions:** `120`
-- **Today's Public Contributions:** `1` / `10+ target`
-- **Current Streak:** `2 days`
+- **Yearly Contributions:** `143`
+- **Today's Public Contributions:** `2` / `10+ target`
+- **Current Streak:** `3 days`
 
 | Repository | Stack | Stars | Last Pushed | Description |
 | --- | --- | ---: | --- | --- |
-| [personal-dev-hub](https://github.com/Ajeesh-iv/personal-dev-hub) | `Python` | 1 | `2026-12-31` | Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker |
-| [Ajeesh-iv](https://github.com/Ajeesh-iv/Ajeesh-iv) | `PowerShell` | 2 | `2026-12-31` | — |
+| [social-media-automation](https://github.com/Ajeesh-iv/social-media-automation) | `Python` | 1 | `2027-01-01` | Autonomous AI social media Reels automation (MoviePy, Motion Canvas, Blender, ComfyUI, Open-Generative-AI, Remotion, Buffer) |
+| [Ajeesh-iv](https://github.com/Ajeesh-iv/Ajeesh-iv) | `PowerShell` | 2 | `2027-01-01` | — |
+| [personal-dev-hub](https://github.com/Ajeesh-iv/personal-dev-hub) | `Python` | 1 | `2027-01-01` | Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker |
 | [can-ai-cook](https://github.com/Ajeesh-iv/can-ai-cook) | `TypeScript` | 1 | `2026-12-28` | — |
 | [couple-verse](https://github.com/Ajeesh-iv/couple-verse) | `TypeScript` | 1 | `2026-12-25` | game |
 | [typing-game-](https://github.com/Ajeesh-iv/typing-game-) | `Markdown` | 1 | `2026-12-15` | used to improve typing speed... |
@@ -30,4 +31,3 @@
 | [Wp](https://github.com/Ajeesh-iv/Wp) | `Markdown` | 1 | `2026-08-24` | encryption |
 | [One-to-one-chat](https://github.com/Ajeesh-iv/One-to-one-chat) | `Kotlin` | 1 | `2026-08-24` | Chatting application |
 | [Smart-app](https://github.com/Ajeesh-iv/Smart-app) | `Markdown` | 1 | `2026-08-23` | android automation tool |
-| [Private-chatting-application-](https://github.com/Ajeesh-iv/Private-chatting-application-) | `Markdown` | 1 | `2026-08-22` | Privacy 🔏 end-to-end encryption |

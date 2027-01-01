@@ -1,25 +1,25 @@
 {
   "username": "Ajeesh-iv",
-  "updated_utc": "2026-12-31 01:17 UTC",
-  "updated_ist": "2026-12-31 06:47 IST",
-  "public_repos": 25,
+  "updated_utc": "2027-01-01 03:17 UTC",
+  "updated_ist": "2027-01-01 08:47 IST",
+  "public_repos": 26,
   "followers": 3,
-  "total_stars": 26,
+  "total_stars": 27,
   "contributions": {
-    "total_year": 120,
-    "today_count": 1,
-    "active_days": 26,
-    "current_streak": 2
+    "total_year": 143,
+    "today_count": 2,
+    "active_days": 27,
+    "current_streak": 3
   },
   "repos": [
     {
-      "name": "personal-dev-hub",
-      "url": "https://github.com/Ajeesh-iv/personal-dev-hub",
+      "name": "social-media-automation",
+      "url": "https://github.com/Ajeesh-iv/social-media-automation",
       "language": "Python",
       "stars": 1,
       "open_issues": 0,
-      "pushed_at": "2026-12-31",
-      "description": "Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker"
+      "pushed_at": "2027-01-01",
+      "description": "Autonomous AI social media Reels automation (MoviePy, Motion Canvas, Blender, ComfyUI, Open-Generative-AI, Remotion, Buffer)"
     },
     {
       "name": "Ajeesh-iv",
@@ -27,8 +27,17 @@
       "language": "PowerShell",
       "stars": 2,
       "open_issues": 0,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "description": ""
+    },
+    {
+      "name": "personal-dev-hub",
+      "url": "https://github.com/Ajeesh-iv/personal-dev-hub",
+      "language": "Python",
+      "stars": 1,
+      "open_issues": 0,
+      "pushed_at": "2027-01-01",
+      "description": "Personal AI & Full-Stack Developer Command Center — daily engineering journal, prompt vault, live tech pulse, and GitHub portfolio tracker"
     },
     {
       "name": "can-ai-cook",
