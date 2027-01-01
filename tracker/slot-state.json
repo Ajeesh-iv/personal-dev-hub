@@ -216,7 +216,8 @@
         "03_hn_ai_pulse",
         "04_devto_pulse",
         "05_prompt_vault",
-        "06_midday_journal"
+        "06_midday_journal",
+        "07_daily_kata"
       ],
       "runs": [
         {
@@ -254,6 +255,12 @@
           "summary": "Logged Midday Check checkpoint in journal/2027-01-01.md; Rendered TODO.md (4 open, 0 done)",
           "utc": "2027-01-01 09:17:36 UTC",
           "ist": "2027-01-01 14:47:36 IST"
+        },
+        {
+          "slot": "07_daily_kata",
+          "summary": "Published daily kata: SQL — Window Functions Over Self-Joins",
+          "utc": "2027-01-01 11:17:36 UTC",
+          "ist": "2027-01-01 16:47:36 IST"
         }
       ]
     }

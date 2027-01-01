@@ -1,7 +1,7 @@
 # Daily Engineering Katas & Micro-Patterns
 
-- **Current Focus (2026-12-31):** [Web Performance — Exponential Backoff with Full Jitter](./daily-kata.md)
-- **Takeaway:** Always combine retry backoff with random jitter to prevent synchronized thundering-herd retries against APIs.
+- **Current Focus (2027-01-01):** [SQL — Window Functions Over Self-Joins](./daily-kata.md)
+- **Takeaway:** Replace correlated subqueries or self-joins with `ROW_NUMBER() OVER (PARTITION BY ... ORDER BY ...)` for single-pass ranking.
 
 ## Rotation Index
 
