@@ -219,7 +219,8 @@
         "06_midday_journal",
         "07_daily_kata",
         "08_snippet_spotlight",
-        "09_tech_radar"
+        "09_tech_radar",
+        "10_repo_audit"
       ],
       "runs": [
         {
@@ -275,6 +276,12 @@
           "summary": "Tracked 5 stack releases",
           "utc": "2027-01-01 15:17:38 UTC",
           "ist": "2027-01-01 20:47:38 IST"
+        },
+        {
+          "slot": "10_repo_audit",
+          "summary": "Audited 26 repos (9 need descriptions)",
+          "utc": "2027-01-01 15:17:39 UTC",
+          "ist": "2027-01-01 20:47:39 IST"
         }
       ]
     }
