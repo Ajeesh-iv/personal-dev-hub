@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "hacker_news": [
+    {
+      "id": 51133319,
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "score": 23,
+      "by": "downbad_"
+    },
+    {
+      "id": 51137603,
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 71,
+      "by": "speckx"
+    },
     {
       "id": 51139415,
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 62,
+      "score": 157,
       "by": "EA-3167"
+    },
+    {
+      "id": 51133798,
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "score": 31,
+      "by": "lokicik"
     },
     {
       "id": 51133672,
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1246,
+      "score": 1364,
       "by": "ff00rr"
     },
     {
-      "id": 51131787,
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 291,
-      "by": "mfrw"
+      "id": 51141341,
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com/",
+      "score": 30,
+      "by": "illegalbyte2"
     },
     {
-      "id": 51103500,
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 126,
-      "by": "bookofjoe"
+      "id": 51137492,
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 90,
+      "by": "rzk"
     },
     {
-      "id": 51104900,
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "score": 98,
-      "by": "zdw"
-    },
-    {
-      "id": 51103957,
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "url": "https://foxmot.com/",
-      "score": 41,
-      "by": "pell"
-    },
-    {
-      "id": 51137603,
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 63,
-      "by": "speckx"
-    },
-    {
-      "id": 51120999,
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1264,
-      "by": "frabjoused"
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 706,
+      "by": "jasondavies"
     }
   ],
   "devto": [
@@ -184,6 +184,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2026-12-31 23:35 UTC",
-  "updated_ist": "2027-01-01 05:05 IST"
+  "updated_utc": "2027-01-01 05:17 UTC",
+  "updated_ist": "2027-01-01 10:47 IST"
 }
