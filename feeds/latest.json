@@ -60,90 +60,91 @@
   ],
   "devto": [
     {
-      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
-      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
-      "reactions": 80,
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "reactions": 38,
       "tags": [
-        "opensource",
-        "githubactions",
-        "cli",
-        "ai"
-      ]
-    },
-    {
-      "title": "On the joy of programming and the weightlessness of achievement",
-      "url": "https://dev.to/pvsdev/on-the-joy-of-programming-and-the-weightlessness-of-achievement-231i",
-      "reactions": 7,
-      "tags": [
+        "threejs",
+        "javascript",
         "ai",
-        "programming",
-        "agents"
-      ]
-    },
-    {
-      "title": "An Agent Can Propose the Work. What Gets to Change the Repo?",
-      "url": "https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7",
-      "reactions": 3,
-      "tags": [
-        "ai",
-        "agents",
-        "githubactions",
-        "devops"
-      ]
-    },
-    {
-      "title": "Coding Agents Broke the Test Pyramid",
-      "url": "https://dev.to/tomerbendavid/the-testing-diamond-when-coding-agents-write-your-tests-1p3a",
-      "reactions": 2,
-      "tags": [
-        "testing",
-        "ai",
-        "coding",
-        "architecture"
-      ]
-    },
-    {
-      "title": "IntelliJ found 0 problems in my AI agent's code. Three minutes later it found 93.",
-      "url": "https://dev.to/codeswithroh/intellij-found-0-problems-in-my-ai-agents-code-three-minutes-later-it-found-93-19g8",
-      "reactions": 6,
-      "tags": [
-        "ai",
-        "kotlin",
-        "jetbrains",
         "showdev"
       ]
     },
     {
-      "title": "Vibe Coding, Where Are You? In My Personal Toolbox.",
-      "url": "https://dev.to/startupcafe/vibe-coding-where-are-you-in-my-personal-toolbox-1eeb",
-      "reactions": 17,
+      "title": "Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0",
+      "url": "https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5",
+      "reactions": 32,
       "tags": [
         "showdev",
-        "vibecoding",
-        "ai",
-        "productivity"
-      ]
-    },
-    {
-      "title": "OpenAI Codex: Stop Repeating Yourself and Make Your Knowledge Reusable",
-      "url": "https://dev.to/robertobutti/openai-codex-stop-repeating-yourself-and-make-your-knowledge-reusable-1j14",
-      "reactions": 0,
-      "tags": [
-        "openai",
-        "codex",
-        "ai",
-        "productivity"
-      ]
-    },
-    {
-      "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
-      "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
-      "reactions": 22,
-      "tags": [
         "discuss",
         "ai",
+        "opensource"
+      ]
+    },
+    {
+      "title": "I never believed in portfolios. Then I saw a clay frog.",
+      "url": "https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml",
+      "reactions": 6,
+      "tags": [
+        "webdev",
+        "ai",
+        "showdev",
+        "beginners"
+      ]
+    },
+    {
+      "title": "Maybe it's time to stop reading the code?",
+      "url": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
+      "reactions": 1,
+      "tags": [
+        "ai",
+        "programming",
         "security",
-        "mcp"
+        "productivity"
+      ]
+    },
+    {
+      "title": "Reflecting on 2026: The Adventures of Blink",
+      "url": "https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn",
+      "reactions": 2,
+      "tags": [
+        "yearinreview",
+        "ai",
+        "development",
+        "career"
+      ]
+    },
+    {
+      "title": "Nobody Needs \"Tests\"",
+      "url": "https://dev.to/thekashey/nobody-needs-tests-2oaa",
+      "reactions": 0,
+      "tags": [
+        "testing",
+        "javascript",
+        "ai",
+        "webdev"
+      ]
+    },
+    {
+      "title": "Typing a meet-up instead of filling in the form",
+      "url": "https://dev.to/remdore/typing-a-meet-up-instead-of-filling-in-the-form-3cbl",
+      "reactions": 9,
+      "tags": [
+        "python",
+        "ai",
+        "opensource",
+        "digitalocean"
+      ]
+    },
+    {
+      "title": "I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server",
+      "url": "https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i",
+      "reactions": 11,
+      "tags": [
+        "android",
+        "opensource",
+        "kotlin",
+        "ai"
       ]
     }
   ],
@@ -184,6 +185,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2027-01-01 05:17 UTC",
-  "updated_ist": "2027-01-01 10:47 IST"
+  "updated_utc": "2027-01-01 06:51 UTC",
+  "updated_ist": "2027-01-01 12:21 IST"
 }

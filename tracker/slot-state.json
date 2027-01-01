@@ -213,7 +213,8 @@
       "completed": [
         "01_morning_journal",
         "02_portfolio_snapshot",
-        "03_hn_ai_pulse"
+        "03_hn_ai_pulse",
+        "04_devto_pulse"
       ],
       "runs": [
         {
@@ -233,6 +234,12 @@
           "summary": "Synced 8 Hacker News stories",
           "utc": "2027-01-01 05:18:09 UTC",
           "ist": "2027-01-01 10:48:09 IST"
+        },
+        {
+          "slot": "04_devto_pulse",
+          "summary": "Synced 8 Dev.to articles",
+          "utc": "2027-01-01 06:51:40 UTC",
+          "ist": "2027-01-01 12:21:40 IST"
         }
       ]
     }
