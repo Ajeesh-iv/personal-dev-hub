@@ -1,11 +1,11 @@
 # Personal AI Prompt Engineering Vault
 
-> Updated: `2026-12-31 10:47 IST` (`2026-12-31 05:17 UTC`)
+> Updated: `2027-01-01 12:47 IST` (`2027-01-01 07:17 UTC`)
 
-## Today's Spotlight Prompt — Postgres Query Plan & Index Tuner (`Databases`)
+## Today's Spotlight Prompt — High-Signal Edge-Case Test Matrix (`Testing`)
 
 ```text
-Given this SQL query and EXPLAIN ANALYZE output, identify sequential scans, bad row estimates, or N+1 loops. Recommend a minimal composite/partial index and verify write overhead.
+List the highest-risk boundary conditions, concurrency races, empty/null inputs, and retry failures for this module, then generate deterministic unit tests without brittle mocks.
 ```
 
 ## Full Prompt Library (8)
