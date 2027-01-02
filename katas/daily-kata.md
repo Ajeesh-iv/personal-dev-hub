@@ -1,11 +1,11 @@
-# Daily Engineering Kata — 2027-01-01
+# Daily Engineering Kata — 2027-01-02
 
-> Refreshed: `2027-01-01 16:47 IST` (`2027-01-01 11:17 UTC`)
+> Refreshed: `2027-01-02 14:24 IST` (`2027-01-02 08:54 UTC`)
 
-## SQL — Window Functions Over Self-Joins
+## React — Derived State Without useEffect
 
-**Key Principle:** Replace correlated subqueries or self-joins with `ROW_NUMBER() OVER (PARTITION BY ... ORDER BY ...)` for single-pass ranking.
+**Key Principle:** Compute filtered lists and totals directly during render (or `useMemo` when expensive) instead of syncing extra state via `useEffect`.
 
 ```
-SELECT * FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY created_at DESC) rn FROM events) t WHERE rn = 1;
+const visible = useMemo(() => items.filter(x => x.active), [items]);
 ```

@@ -1,7 +1,7 @@
 # Daily Engineering Katas & Micro-Patterns
 
-- **Current Focus (2027-01-01):** [SQL — Window Functions Over Self-Joins](./daily-kata.md)
-- **Takeaway:** Replace correlated subqueries or self-joins with `ROW_NUMBER() OVER (PARTITION BY ... ORDER BY ...)` for single-pass ranking.
+- **Current Focus (2027-01-02):** [React — Derived State Without useEffect](./daily-kata.md)
+- **Takeaway:** Compute filtered lists and totals directly during render (or `useMemo` when expensive) instead of syncing extra state via `useEffect`.
 
 ## Rotation Index
 
