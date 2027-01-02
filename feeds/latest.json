@@ -60,91 +60,91 @@
   ],
   "devto": [
     {
-      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
-      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
-      "reactions": 38,
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "reactions": 59,
       "tags": [
-        "threejs",
-        "javascript",
         "ai",
-        "showdev"
-      ]
-    },
-    {
-      "title": "Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0",
-      "url": "https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5",
-      "reactions": 32,
-      "tags": [
-        "showdev",
-        "discuss",
-        "ai",
-        "opensource"
-      ]
-    },
-    {
-      "title": "I never believed in portfolios. Then I saw a clay frog.",
-      "url": "https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml",
-      "reactions": 6,
-      "tags": [
+        "programming",
         "webdev",
+        "discuss"
+      ]
+    },
+    {
+      "title": "Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories",
+      "url": "https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl",
+      "reactions": 15,
+      "tags": [
         "ai",
-        "showdev",
+        "agents",
+        "softwareengineering",
         "beginners"
       ]
     },
     {
-      "title": "Maybe it's time to stop reading the code?",
-      "url": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
-      "reactions": 1,
+      "title": "My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models",
+      "url": "https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck",
+      "reactions": 8,
       "tags": [
+        "devchallenge",
+        "newyearchallenge",
         "ai",
-        "programming",
-        "security",
-        "productivity"
+        "discuss"
       ]
     },
     {
-      "title": "Reflecting on 2026: The Adventures of Blink",
-      "url": "https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn",
-      "reactions": 2,
+      "title": "I Asked an AI for Its New Year's Resolutions. It Wants to Lose 10 Pounds.",
+      "url": "https://dev.to/deavgprime/i-asked-an-ai-for-its-new-years-resolutions-it-wants-to-lose-10-pounds-3hi6",
+      "reactions": 14,
       "tags": [
-        "yearinreview",
+        "discuss",
         "ai",
-        "development",
-        "career"
+        "productivity",
+        "agents"
       ]
     },
     {
-      "title": "Nobody Needs \"Tests\"",
-      "url": "https://dev.to/thekashey/nobody-needs-tests-2oaa",
-      "reactions": 0,
-      "tags": [
-        "testing",
-        "javascript",
-        "ai",
-        "webdev"
-      ]
-    },
-    {
-      "title": "Typing a meet-up instead of filling in the form",
-      "url": "https://dev.to/remdore/typing-a-meet-up-instead-of-filling-in-the-form-3cbl",
+      "title": "I overstated what my agent's rejected model showed",
+      "url": "https://dev.to/mzee04/i-overstated-what-my-agents-rejected-model-showed-2pm0",
       "reactions": 9,
       "tags": [
-        "python",
         "ai",
-        "opensource",
-        "digitalocean"
+        "agents",
+        "python",
+        "sql"
       ]
     },
     {
-      "title": "I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server",
-      "url": "https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i",
-      "reactions": 11,
+      "title": "My Instagram, locally: backing up 10,000 posts and making them searchable (vibecoded, of course)",
+      "url": "https://dev.to/dvddpl/my-instagram-locally-backing-up-10000-posts-and-making-them-searchable-vibecoded-of-course-2jbc",
+      "reactions": 1,
       "tags": [
-        "android",
-        "opensource",
-        "kotlin",
-        "ai"
+        "aws",
+        "dynamodb",
+        "ai",
+        "builtwithkiro"
+      ]
+    },
+    {
+      "title": "Code or timeline? Two ways to time a title card",
+      "url": "https://dev.to/amananandrai/code-or-timeline-two-ways-to-time-a-title-card-51h0",
+      "reactions": 6,
+      "tags": [
+        "animation",
+        "tutorial",
+        "ai",
+        "claude"
+      ]
+    },
+    {
+      "title": "I hate bragging about myself, so I asked AI to help",
+      "url": "https://dev.to/deeheber/i-hate-bragging-about-myself-so-i-asked-ai-to-help-nad",
+      "reactions": 2,
+      "tags": [
+        "career",
+        "ai",
+        "productivity",
+        "opensource"
       ]
     }
   ],
@@ -185,6 +185,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2027-01-02 03:54 UTC",
-  "updated_ist": "2027-01-02 09:24 IST"
+  "updated_utc": "2027-01-02 06:08 UTC",
+  "updated_ist": "2027-01-02 11:38 IST"
 }

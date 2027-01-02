@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2027-01-02 09:24 IST` (`2027-01-02 03:54 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `3 / 12`
+> **Last Synced:** `2027-01-02 11:38 IST` (`2027-01-02 06:08 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `4 / 12`
 
 ## Quick Personal Commands
 
@@ -54,9 +54,9 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 - **HN (918▲):** [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
 - **HN (166▲):** [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
 - **HN (39▲):** [Turn your Mermaid architecture into claymotion](https://suvirbhargav.github.io/claymaid/)
-- **Dev.to (❤️ 38):** [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
-- **Dev.to (❤️ 32):** [Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0](https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5)
-- **Dev.to (❤️ 6):** [I never believed in portfolios. Then I saw a clay frog.](https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml)
+- **Dev.to (❤️ 59):** [Ink & Diff: Your AI Moved the Code. Your Map Didn't.](https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f)
+- **Dev.to (❤️ 15):** [Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories](https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl)
+- **Dev.to (❤️ 8):** [My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models](https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck)
 
 ## Automated Daily Cadence (10+ Contributions/Day)
 
