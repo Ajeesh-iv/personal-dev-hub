@@ -2,60 +2,60 @@
   "date": "2027-01-02",
   "hacker_news": [
     {
+      "id": 51159712,
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "score": 7,
+      "by": "mlapeter"
+    },
+    {
       "id": 51147014,
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 374,
+      "score": 626,
       "by": "newswangerd"
+    },
+    {
+      "id": 51159069,
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "score": 31,
+      "by": "nemoniac"
     },
     {
       "id": 51154827,
       "title": "2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "score": 80,
+      "score": 330,
       "by": "simonw"
     },
     {
-      "id": 51146184,
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "score": 918,
-      "by": "michalc"
-    },
-    {
-      "id": 51152038,
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "score": 166,
-      "by": "freelaptops"
+      "id": 51152617,
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "score": 257,
+      "by": "cwal37"
     },
     {
       "id": 51130128,
       "title": "Turn your Mermaid architecture into claymotion",
       "url": "https://suvirbhargav.github.io/claymaid/",
-      "score": 39,
+      "score": 165,
       "by": "suvirb"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 266,
+      "by": "freelaptops"
     },
     {
       "id": 51147905,
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "score": 322,
+      "score": 420,
       "by": "tjansen"
-    },
-    {
-      "id": 51146328,
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "score": 446,
-      "by": "DGAP"
-    },
-    {
-      "id": 51147592,
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "score": 178,
-      "by": "contact9879"
     }
   ],
   "devto": [
@@ -185,6 +185,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2027-01-02 08:54 UTC",
-  "updated_ist": "2027-01-02 14:24 IST"
+  "updated_utc": "2027-01-02 13:40 UTC",
+  "updated_ist": "2027-01-02 19:10 IST"
 }

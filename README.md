@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2027-01-02 14:47 IST` (`2027-01-02 09:17 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `12 / 12`
+> **Last Synced:** `2027-01-02 19:10 IST` (`2027-01-02 13:40 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `12 / 12`
 
 ## Quick Personal Commands
 
@@ -49,11 +49,11 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 
 ## Today's AI & Engineering Pulse
 
-- **HN (374▲):** [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
-- **HN (80▲):** [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
-- **HN (918▲):** [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
-- **HN (166▲):** [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
-- **HN (39▲):** [Turn your Mermaid architecture into claymotion](https://suvirbhargav.github.io/claymaid/)
+- **HN (7▲):** [Semaglutide linked to 5 kg weight loss but no increase in daily steps](https://doi.org/10.1001/jamanetworkopen.2026.50838)
+- **HN (626▲):** [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
+- **HN (31▲):** [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/)
+- **HN (330▲):** [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- **HN (257▲):** [Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work](https://spacexsi.com/legal/terms-of-service)
 - **Dev.to (❤️ 59):** [Ink & Diff: Your AI Moved the Code. Your Map Didn't.](https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f)
 - **Dev.to (❤️ 15):** [Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories](https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl)
 - **Dev.to (❤️ 8):** [My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models](https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck)
