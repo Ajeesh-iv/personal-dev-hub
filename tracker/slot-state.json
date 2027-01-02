@@ -320,7 +320,8 @@
         "05_prompt_vault",
         "06_midday_journal",
         "07_daily_kata",
-        "08_snippet_spotlight"
+        "08_snippet_spotlight",
+        "09_tech_radar"
       ],
       "runs": [
         {
@@ -370,6 +371,12 @@
           "summary": "Spotlighted snippet powershell/quick_git_sync.ps1 (3 indexed)",
           "utc": "2027-01-02 08:54:06 UTC",
           "ist": "2027-01-02 14:24:06 IST"
+        },
+        {
+          "slot": "09_tech_radar",
+          "summary": "Tracked 5 stack releases",
+          "utc": "2027-01-02 08:54:10 UTC",
+          "ist": "2027-01-02 14:24:10 IST"
         }
       ]
     }
