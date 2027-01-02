@@ -319,7 +319,8 @@
         "04_devto_pulse",
         "05_prompt_vault",
         "06_midday_journal",
-        "07_daily_kata"
+        "07_daily_kata",
+        "08_snippet_spotlight"
       ],
       "runs": [
         {
@@ -363,6 +364,12 @@
           "summary": "Published daily kata: React — Derived State Without useEffect",
           "utc": "2027-01-02 08:54:05 UTC",
           "ist": "2027-01-02 14:24:05 IST"
+        },
+        {
+          "slot": "08_snippet_spotlight",
+          "summary": "Spotlighted snippet powershell/quick_git_sync.ps1 (3 indexed)",
+          "utc": "2027-01-02 08:54:06 UTC",
+          "ist": "2027-01-02 14:24:06 IST"
         }
       ]
     }

@@ -1,24 +1,21 @@
-# Snippet Spotlight — 2027-01-01
+# Snippet Spotlight — 2027-01-02
 
-> Selected: `typescript/typed_result.ts` • Updated `2027-01-01 18:47 IST` (`2027-01-01 13:17 UTC`)
+> Selected: `powershell/quick_git_sync.ps1` • Updated `2027-01-02 14:24 IST` (`2027-01-02 08:54 UTC`)
 
-```ts
-/**
- * Exhaustive Result union for predictable TypeScript service error handling.
- */
-export type Result<T, E = Error> =
-  | { ok: true; value: T }
-  | { ok: false; error: E };
+```ps1
+param(
+    [string]$Message = ""
+)
 
-export const ok = <T>(value: T): Result<T, never> => ({ ok: true, value });
-
-export const err = <E>(error: E): Result<never, E> => ({ ok: false, error });
-
-export async function tryCatch<T>(fn: () => Promise<T>): Promise<Result<T, Error>> {
-  try {
-    return ok(await fn());
-  } catch (error) {
-    return err(error instanceof Error ? error : new Error(String(error)));
-  }
+$ErrorActionPreference = "Stop"
+if ([string]::IsNullOrWhiteSpace($Message)) {
+    $Message = "chore: sync personal dev hub ($(Get-Date -Format 'yyyy-MM-dd HH:mm'))"
 }
+
+git add -A
+if (git status --porcelain) {
+    git commit -m $Message
+}
+git pull --rebase --autostash origin main
+git push origin main
 ```
