@@ -1,11 +1,11 @@
 # Personal AI Prompt Engineering Vault
 
-> Updated: `2027-01-01 12:47 IST` (`2027-01-01 07:17 UTC`)
+> Updated: `2027-01-02 13:11 IST` (`2027-01-02 07:41 UTC`)
 
-## Today's Spotlight Prompt — High-Signal Edge-Case Test Matrix (`Testing`)
+## Today's Spotlight Prompt — API & Auth Threat Model Checklist (`Security`)
 
 ```text
-List the highest-risk boundary conditions, concurrency races, empty/null inputs, and retry failures for this module, then generate deterministic unit tests without brittle mocks.
+Trace untrusted inputs through auth checks, SQL/command calls, SSRF surfaces, and secret handling. Flag concrete exploit paths and minimal remediations.
 ```
 
 ## Full Prompt Library (8)

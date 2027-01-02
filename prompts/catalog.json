@@ -49,6 +49,6 @@
       "prompt": "Trace untrusted inputs through auth checks, SQL/command calls, SSRF surfaces, and secret handling. Flag concrete exploit paths and minimal remediations."
     }
   ],
-  "spotlight_id": "edge-case-tests",
-  "updated_utc": "2027-01-01 07:17 UTC"
+  "spotlight_id": "security-threat-check",
+  "updated_utc": "2027-01-02 07:41 UTC"
 }
