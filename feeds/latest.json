@@ -1,61 +1,61 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "hacker_news": [
     {
       "id": 51147014,
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 79,
+      "score": 374,
       "by": "newswangerd"
     },
     {
-      "id": 51152038,
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "score": 88,
-      "by": "freelaptops"
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 80,
+      "by": "simonw"
     },
     {
       "id": 51146184,
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "score": 831,
+      "score": 918,
       "by": "michalc"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 166,
+      "by": "freelaptops"
+    },
+    {
+      "id": 51130128,
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "score": 39,
+      "by": "suvirb"
     },
     {
       "id": 51147905,
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "score": 260,
+      "score": 322,
       "by": "tjansen"
     },
     {
       "id": 51146328,
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
-      "score": 361,
+      "score": 446,
       "by": "DGAP"
     },
     {
       "id": 51147592,
       "title": "Public Domain Day 2027 in Literature",
       "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "score": 167,
+      "score": 178,
       "by": "contact9879"
-    },
-    {
-      "id": 51148930,
-      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
-      "url": "https://github.com/calebj0seph/yonder",
-      "score": 11,
-      "by": "calebj0seph"
-    },
-    {
-      "id": 51141439,
-      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-      "url": "https://github.com/rubberduckmaths/octonary-cubic",
-      "score": 12,
-      "by": "AnotherGoodName"
     }
   ],
   "devto": [
@@ -185,6 +185,6 @@
       "published": "2026-12-17"
     }
   ],
-  "updated_utc": "2027-01-01 23:35 UTC",
-  "updated_ist": "2027-01-02 05:05 IST"
+  "updated_utc": "2027-01-02 03:54 UTC",
+  "updated_ist": "2027-01-02 09:24 IST"
 }

@@ -6,7 +6,7 @@ Connected personal engineering workspace, knowledge vault, live tech radar, and 
   <img src="./tracker/status-badge.svg" width="100%" alt="Personal Dev Hub Live Status" />
 </div>
 
-> **Last Synced:** `2027-01-02 09:18 IST` (`2027-01-02 03:48 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `2 / 12`
+> **Last Synced:** `2027-01-02 09:24 IST` (`2027-01-02 03:54 UTC`) • **Daily Target:** `10+` contributions/day • **Today's Completed Sync Modules:** `3 / 12`
 
 ## Quick Personal Commands
 
@@ -49,11 +49,11 @@ python hub.py prompt add "Debug FastAPI" --category Python --body "Trace async D
 
 ## Today's AI & Engineering Pulse
 
-- **HN (79▲):** [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
-- **HN (88▲):** [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
-- **HN (831▲):** [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
-- **HN (260▲):** [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21)
-- **HN (361▲):** [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328)
+- **HN (374▲):** [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
+- **HN (80▲):** [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- **HN (918▲):** [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+- **HN (166▲):** [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
+- **HN (39▲):** [Turn your Mermaid architecture into claymotion](https://suvirbhargav.github.io/claymaid/)
 - **Dev.to (❤️ 38):** [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
 - **Dev.to (❤️ 32):** [Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0](https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5)
 - **Dev.to (❤️ 6):** [I never believed in portfolios. Then I saw a clay frog.](https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml)
